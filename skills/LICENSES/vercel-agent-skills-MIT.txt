@@ -1,4 +1,0 @@
-Source: https://github.com/vercel-labs/agent-skills (archive commit 18e8440f8e9eebe072fe1617bf19af957e942a97)
-Licence: MIT, as stated in the repository README ("## License / MIT"). The archive has no LICENSE file.
-Use here: ideas only (no text copied) in skills/frontend-astro.md.
-Checked: 2026-12-19.

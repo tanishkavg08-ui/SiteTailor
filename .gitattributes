@@ -1,2 +1,0 @@
-# The same line endings on every system: a clone on Windows would otherwise get other bytes, and undoing a change could not restore them.
-* text=auto eol=lf

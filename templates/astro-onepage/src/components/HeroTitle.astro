@@ -1,9 +1,0 @@
----
-// The page headline, as large as its own words allow: up to 5rem, about four lines, never wider than its longest word. --title: a client's "smaller" or "larger".
-interface Props { text: string; width?: number }  // width: the column in px on a desktop screen
-const { text, width = 540 } = Astro.props;
-const longest = Math.max(...text.split(/[\s-]+/).map((w) => w.length));
-const px = Math.max(40, Math.min(80, Math.sqrt((380 * width) / (text.length * 0.6))));
-const cqi = Math.min(16, 100 / (longest * 0.64));
----
-<div class="@container"><h1 style={`font-size: min(var(--title, 1) * ${(px / 16).toFixed(2)}rem, min(var(--title, 1), 1) * ${cqi.toFixed(1)}cqi); line-height: 1.05; overflow-wrap: break-word`}>{text}</h1></div>

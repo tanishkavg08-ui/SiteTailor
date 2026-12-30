@@ -1,9 +1,0 @@
----
-// Drawn artwork for the kind of business, in the site's own colours: decoration, never presented as the owner's work.
-// Drawing rules: lines are `d` (they draw themselves, see global.css) with pathLength 1; stroke = text colour, `p` = primary.
-interface Props { name: string; class?: string; scroll?: boolean }  // scroll = draw while it comes into view
-const { name, class: extra, scroll = false } = Astro.props;
-const files = import.meta.glob<{ default: any }>("./art/*.astro", { eager: true });
-const Drawing = files[`./art/${name}.astro`]?.default;
----
-{Drawing && <div class:list={["art", scroll && "art-scroll", extra]} aria-hidden="true"><Drawing /></div>}

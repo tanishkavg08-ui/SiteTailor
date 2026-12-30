@@ -1,4 +1,0 @@
-Source: https://github.com/multica-ai/andrej-karpathy-skills (archive commit 2c606141936f1eeef17fa3043a72095b4765b9c2)
-Licence: MIT, as stated in the repository README ("## License / MIT"). The archive has no LICENSE file.
-Use here: ideas only, rewritten in our own words, in skills/minimal-code.md.
-Checked: 2026-12-19.

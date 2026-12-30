@@ -1,9 +1,0 @@
-{
-  "name": "sitetailor-audit-tools",
-  "private": true,
-  "description": "Audit tools run against generated sites (axe-core, Lighthouse). Not shipped with sites.",
-  "dependencies": {
-    "axe-core": "^4.10.0",
-    "lighthouse": "^12.0.0"
-  }
-}
